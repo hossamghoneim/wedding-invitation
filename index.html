@@ -20,7 +20,6 @@
             background: linear-gradient(to right, #bf953f 0%, #fcf6ba 45%, #b38728 60%, #fcf6ba 80%, #aa771c 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            /* سرعنا اللمعة شوية عشان تبان على الموبايل */
             animation: gold-shine 2.5s linear infinite;
         }
         .gold-border { border-color: #d4af37; }
@@ -162,9 +161,9 @@
         
         <div class="absolute -inset-2 bg-gradient-to-br from-gold-500/20 via-transparent to-transparent opacity-40 pointer-events-none"></div>
 
-        <!-- Quranic Verse -->
+        <!-- Quranic Verse (Enlarged and optimized for readability) -->
         <div class="mb-6 md:mb-8 w-full flex justify-center stagger-1">
-            <p class="title-font text-[13px] sm:text-sm md:text-base lg:text-lg text-[#d4af37] drop-shadow-md leading-relaxed text-center px-1">
+            <p class="title-font text-base sm:text-lg md:text-2xl font-bold text-[#d4af37] drop-shadow-[0_2px_8px_rgba(212,175,55,0.4)] leading-loose text-center px-2">
                 ﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ﴾
             </p>
         </div>
@@ -274,19 +273,18 @@
         function createStars() {
             const container = document.getElementById('stars-container');
             const isMobile = window.innerWidth <= 768;
-            const starCount = isMobile ? 30 : 50; // تقليل العدد نسبياً ع الموبايل عشان الأداء، بس الحجم أكبر
+            const starCount = isMobile ? 30 : 50;
             
             for (let i = 0; i < starCount; i++) {
                 let star = document.createElement('div');
                 star.className = 'star';
                 
-                // أحجام عشوائية أكبر شوية عشان تبان ع الموبايل
-                let size = Math.random() * 3 + 2; // من 2px لـ 5px
+                let size = Math.random() * 3 + 2; 
                 star.style.width = size + 'px';
                 star.style.height = size + 'px';
                 
                 star.style.left = Math.random() * 100 + 'vw';
-                star.style.animationDuration = (Math.random() * 5 + 4) + 's'; // من 4 لـ 9 ثواني 
+                star.style.animationDuration = (Math.random() * 5 + 4) + 's'; 
                 star.style.animationDelay = Math.random() * 5 + 's';
                 container.appendChild(star);
             }
