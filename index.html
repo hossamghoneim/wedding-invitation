@@ -61,12 +61,12 @@
         }
     </style>
 </head>
-<body class="min-h-screen flex flex-col items-center justify-center p-4 relative">
+<body class="min-h-screen flex flex-col items-center justify-center p-4 relative py-10">
     
     <!-- Pattern Overlay -->
     <div class="absolute inset-0 bg-pattern"></div>
 
-    <!-- Decorative Florals (SVG Format - Guaranteed to work) -->
+    <!-- Decorative Florals (SVG Format) -->
     
     <!-- Top Left Floral -->
     <div class="absolute top-0 left-0 w-40 h-40 md:w-56 md:h-56 opacity-60 animate-float pointer-events-none text-[#d4af37]">
@@ -102,43 +102,51 @@
         </svg>
     </div>
 
-    <!-- Small Gold Dots -->
-    <div class="absolute top-1/4 right-1/4 w-4 h-4 rounded-full gold-bg animate-pulse-slow pointer-events-none" style="background-color: #d4af37;"></div>
-    <div class="absolute bottom-1/3 left-1/3 w-3 h-3 rounded-full gold-bg animate-pulse-slow pointer-events-none" style="background-color: #d4af37; animation-delay: 2s;"></div>
-
     <!-- Main Card Container -->
-    <div class="main-card max-w-lg w-full bg-slate-950/90 p-8 md:p-12 rounded-3xl border-2 gold-border flex flex-col items-center text-center shadow-[0_0_60px_-15px_rgba(212,175,55,0.3)] relative overflow-hidden backdrop-blur-md animate-fade-in-up">
+    <div class="main-card max-w-lg w-full bg-slate-950/90 p-8 md:p-12 rounded-3xl border-2 gold-border flex flex-col items-center text-center shadow-[0_0_60px_-15px_rgba(212,175,55,0.3)] relative overflow-hidden backdrop-blur-md animate-fade-in-up z-10">
         
         <!-- Subtle Overlay Light -->
         <div class="absolute -inset-2 bg-gradient-to-br from-gold-500/10 via-transparent to-transparent opacity-30"></div>
 
-        <p class="text-xs md:text-sm mb-6 tracking-[0.2em] text-slate-400 uppercase kufi-font animate-pulse-slow">Save The Date</p>
+        <!-- Quranic Verse -->
+        <div class="mb-8 px-2">
+            <p class="title-font text-xl md:text-2xl text-[#d4af37] leading-relaxed drop-shadow-md">
+                ﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ﴾
+            </p>
+        </div>
         
         <!-- Names with Shine -->
-        <div class="mb-6 mt-2 relative">
-            <h1 class="title-font text-5xl md:text-7xl font-bold tracking-wide gold-text leading-tight">
+        <div class="mb-6 relative">
+            <h1 class="title-font text-6xl md:text-7xl font-bold tracking-wide gold-text leading-tight">
                 حسام
                 <span class="block text-3xl font-normal mx-2 text-slate-300 title-font">&</span>
                 حبيبة
             </h1>
         </div>
         
-        <p class="text-xl md:text-2xl text-slate-200 mb-10 leading-relaxed font-light">
+        <p class="text-lg md:text-xl text-slate-200 mb-10 leading-relaxed font-light">
             بكل حبٍ نتشرف بدعوتكم لمشاركتنا فرحتنا<br>وبداية فصٍل جديد من حياتنا معاً
         </p>
 
-        <!-- Date & Time & Location (Highlighted) -->
-        <div class="py-6 border-y-2 border-slate-700 w-full mb-10 relative">
+        <!-- Date & Time & Location -->
+        <div class="py-8 border-y-2 border-slate-700 w-full mb-10 relative">
             <div class="absolute -top-3 left-1/2 -translate-x-1/2 px-4 bg-slate-950 gold-border border rounded-full text-xs text-slate-400">اليوم الموعود</div>
+            
             <p class="text-3xl font-bold text-slate-100 kufi-font mb-2">الجمعة</p>
-            <p class="text-5xl font-black gold-text mb-2">21</p>
-            <p class="text-2xl font-semibold text-slate-100 kufi-font mb-3">أغسطس 2026</p>
-            <p class="text-slate-300 text-lg">في تمام الساعة <span class="font-bold text-slate-100">الثامنة مساءً</span></p>
+            <p class="text-6xl font-black gold-text mb-2 drop-shadow-lg">21</p>
+            <p class="text-2xl font-semibold text-slate-100 kufi-font mb-4">أغسطس 2026</p>
+            <p class="text-slate-300 text-lg mb-8">في تمام الساعة <span class="font-bold text-slate-100">الثامنة مساءً</span></p>
+            
+            <!-- Venue Name Box -->
+            <div class="bg-slate-900/60 py-4 px-8 rounded-2xl border border-[#d4af37]/30 mb-6 inline-block shadow-inner">
+                <p class="text-2xl md:text-3xl font-bold text-[#d4af37] kufi-font tracking-wide">قاعة الأندلسية</p>
+                <p class="text-slate-300 text-base md:text-lg mt-2">بمدينة نصر</p>
+            </div>
             
             <!-- Map Link Button -->
-            <div class="mt-6">
-                <a href="https://maps.app.goo.gl/VqP15wBJa8bPdDYJ9" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-slate-900 border border-[#d4af37] text-[#d4af37] rounded-full hover:bg-[#d4af37] hover:text-slate-900 transition-all duration-300 shadow-[0_0_15px_-3px_rgba(212,175,55,0.4)] hover:shadow-[0_0_20px_0px_rgba(212,175,55,0.6)] font-semibold text-sm md:text-base">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+            <div class="mt-2 w-full flex justify-center">
+                <a href="https://maps.app.goo.gl/VqP15wBJa8bPdDYJ9" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 px-8 py-3.5 bg-slate-900 border-2 border-[#d4af37] text-[#d4af37] rounded-full hover:bg-[#d4af37] hover:text-slate-950 transition-all duration-300 shadow-[0_0_20px_-5px_rgba(212,175,55,0.5)] hover:shadow-[0_0_25px_0px_rgba(212,175,55,0.7)] font-bold text-base md:text-lg w-[90%] md:w-auto">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 20 20" fill="currentColor">
                         <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
                     </svg>
                     عرض موقع القاعة على الخريطة
@@ -146,26 +154,34 @@
             </div>
         </div>
 
-        <!-- Countdown Timer (Enhanced) -->
-        <div class="w-full relative">
-            <div class="absolute -top-3 left-1/2 -translate-x-1/2 px-4 bg-slate-950 gold-border border rounded-full text-xs text-slate-400">متبقي على الفرحة</div>
+        <!-- Countdown Timer (Enhanced Design) -->
+        <div class="w-full relative mt-4">
             
-            <div class="flex justify-center gap-5 text-center direction-ltr mt-6" dir="ltr">
+            <!-- New Beautiful Title for Countdown -->
+            <div class="flex items-center justify-center gap-4 mb-8">
+                <div class="h-[2px] w-12 md:w-20 bg-gradient-to-r from-transparent to-[#d4af37]"></div>
+                <h3 class="title-font text-3xl md:text-4xl text-slate-100 tracking-wide drop-shadow-md">
+                    متبقي على <span class="gold-text font-bold">الفرحة</span>
+                </h3>
+                <div class="h-[2px] w-12 md:w-20 bg-gradient-to-l from-transparent to-[#d4af37]"></div>
+            </div>
+            
+            <div class="flex justify-center gap-4 md:gap-6 text-center direction-ltr" dir="ltr">
                 <div class="flex flex-col transform transition-transform hover:scale-110">
-                    <span id="days" class="text-4xl md:text-5xl font-extrabold gold-text bg-slate-900 border border-slate-700 rounded-2xl p-4 min-w-[85px] shadow-lg animate-pulse-slow">00</span>
-                    <span class="text-xs text-slate-400 mt-3 kufi-font">يوم</span>
+                    <span id="days" class="text-4xl md:text-5xl font-extrabold gold-text bg-slate-900/80 border border-[#d4af37]/50 rounded-2xl p-4 min-w-[80px] md:min-w-[90px] shadow-[0_4px_20px_-5px_rgba(212,175,55,0.3)] animate-pulse-slow">00</span>
+                    <span class="text-sm md:text-base text-slate-300 mt-3 kufi-font font-semibold">يوم</span>
                 </div>
                 <div class="flex flex-col transform transition-transform hover:scale-110" style="animation-delay: 0.5s;">
-                    <span id="hours" class="text-4xl md:text-5xl font-extrabold gold-text bg-slate-900 border border-slate-700 rounded-2xl p-4 min-w-[85px] shadow-lg animate-pulse-slow">00</span>
-                    <span class="text-xs text-slate-400 mt-3 kufi-font">ساعة</span>
+                    <span id="hours" class="text-4xl md:text-5xl font-extrabold gold-text bg-slate-900/80 border border-[#d4af37]/50 rounded-2xl p-4 min-w-[80px] md:min-w-[90px] shadow-[0_4px_20px_-5px_rgba(212,175,55,0.3)] animate-pulse-slow">00</span>
+                    <span class="text-sm md:text-base text-slate-300 mt-3 kufi-font font-semibold">ساعة</span>
                 </div>
                 <div class="flex flex-col transform transition-transform hover:scale-110" style="animation-delay: 1s;">
-                    <span id="minutes" class="text-4xl md:text-5xl font-extrabold gold-text bg-slate-900 border border-slate-700 rounded-2xl p-4 min-w-[85px] shadow-lg animate-pulse-slow">00</span>
-                    <span class="text-xs text-slate-400 mt-3 kufi-font">دقيقة</span>
+                    <span id="minutes" class="text-4xl md:text-5xl font-extrabold gold-text bg-slate-900/80 border border-[#d4af37]/50 rounded-2xl p-4 min-w-[80px] md:min-w-[90px] shadow-[0_4px_20px_-5px_rgba(212,175,55,0.3)] animate-pulse-slow">00</span>
+                    <span class="text-sm md:text-base text-slate-300 mt-3 kufi-font font-semibold">دقيقة</span>
                 </div>
                 <div class="flex flex-col transform transition-transform hover:scale-110" style="animation-delay: 1.5s;">
-                    <span id="seconds" class="text-4xl md:text-5xl font-extrabold gold-text bg-slate-900 border border-slate-700 rounded-2xl p-4 min-w-[85px] shadow-lg animate-pulse-slow">00</span>
-                    <span class="text-xs text-slate-400 mt-3 kufi-font">ثانية</span>
+                    <span id="seconds" class="text-4xl md:text-5xl font-extrabold gold-text bg-slate-900/80 border border-[#d4af37]/50 rounded-2xl p-4 min-w-[80px] md:min-w-[90px] shadow-[0_4px_20px_-5px_rgba(212,175,55,0.3)] animate-pulse-slow">00</span>
+                    <span class="text-sm md:text-base text-slate-300 mt-3 kufi-font font-semibold">ثانية</span>
                 </div>
             </div>
         </div>
@@ -173,7 +189,7 @@
     </div>
 
     <!-- Final Footer Note -->
-    <p class="text-slate-600 text-xs mt-10 kufi-font animate-pulse-slow">ننتظركم بكل حب</p>
+    <p class="text-slate-500 text-sm mt-8 kufi-font animate-pulse-slow tracking-wide">ننتظركم بكل حب</p>
 
     <!-- Countdown Logic -->
     <script>
